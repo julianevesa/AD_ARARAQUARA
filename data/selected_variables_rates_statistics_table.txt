@@ -1,0 +1,13 @@
+DESCRIPTIVE STATISTICS TABLE (PROPORTIONS / RATES)
+Housing variables deflated by v0007 and population variables by V00005.
+
+          Count  Mean (%)  Standard Deviation  Minimum (%)  Maximum (%)
+V00006_P  389.0      0.02                0.33          0.0         5.96
+V00050_P  389.0      0.01                0.15          0.0         2.94
+V00056_P  389.0      0.01                0.16          0.0         3.21
+V00113_P  389.0      0.12                2.43          0.0        47.96
+V00118_P  389.0      0.02                0.31          0.0         6.19
+V00312_P  389.0      0.12                2.18          0.0        42.86
+V00315_P  389.0      0.02                0.26          0.0         4.64
+V00464_P  389.0      0.30                3.88          0.0        63.27
+V00008_P  387.0     10.63                4.51          0.0        24.18
